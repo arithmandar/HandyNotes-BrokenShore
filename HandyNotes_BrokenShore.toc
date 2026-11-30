@@ -1,4 +1,4 @@
-﻿## Interface: 120105
+﻿## Interface: 120105, 120107
 ## Title: HandyNotes - Broken Shore
 ## Notes: Shows points of interest in Broken Shore
 ## Title-deDE: HandyNotes – Verheerte Küste
