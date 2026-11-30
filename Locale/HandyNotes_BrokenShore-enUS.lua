@@ -1,4 +1,7 @@
-﻿local _G = getfenv(0)
+﻿-----------------------------------------------------------------------
+-- Localization for HandyNotes_BrokenShore addon (English)
+-----------------------------------------------------------------------
+local _G = getfenv(0)
 local LibStub = _G.LibStub
 local AceLocale = LibStub:GetLibrary("AceLocale-3.0");
 local L = AceLocale:NewLocale("HandyNotes_BrokenShore", "enUS", true, true);

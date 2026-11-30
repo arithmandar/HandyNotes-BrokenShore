@@ -1,9 +1,7 @@
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Handler for HandyNotes_BrokenShore addon
 -----------------------------------------------------------------------
--- Functions
 local _G = getfenv(0)
--- Libraries
 local string = _G.string
 local format = string.format
 local next, pairs, select = next, pairs, select
@@ -16,9 +14,6 @@ local C_QuestLog = _G.C_QuestLog
 local IsQuestFlaggedCompleted = C_QuestLog.IsQuestFlaggedCompleted
 local GetTitleForQuestID = C_QuestLog.GetTitleForQuestID
 
--- ----------------------------------------------------------------------------
--- AddOn namespace.
--- ----------------------------------------------------------------------------
 local FOLDER_NAME, private = ...
 
 local LibStub = _G.LibStub
